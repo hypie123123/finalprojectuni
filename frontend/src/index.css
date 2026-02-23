@@ -1,0 +1,27 @@
+/* reset */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  background: #0f0f0f; /* dark */
+  overflow-x: hidden;
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI",
+    Roboto, Helvetica, Arial, sans-serif;
+}
+
+/* Vite root */
+#root {
+  min-height: 100vh;
+  background: #0f0f0f; /* dark */
+  margin: 0;
+  padding: 0;
+}
+
